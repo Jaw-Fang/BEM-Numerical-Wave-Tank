@@ -69,7 +69,7 @@ def run(P):
                         s.append(sa+x[i]/nsub); t.append(sb+x[j]/nsub); ww.append(wg[i]*wg[j]/nsub**2)
         return np.array(s), np.array(t), np.array(ww)
     FAR = rule(1, 2); NEAR = rule(4, 3)
-    A = np.empty((N, N)); B = np.empty((N, NF+len(WM)))
+    A = np.empty((N, N), order='F'); B = np.empty((N, NF+len(WM)), order='F')
     s, t_, wq = FAR
     CH = max(1, int(3.0e6/(N*4)))
     for i0 in range(0, N, CH):
@@ -112,7 +112,8 @@ def run(P):
     X = sla.lu_solve(lu, B, overwrite_b=True, check_finite=False); del lu, B
     X0W = np.where(np.isclose(C[:, 0], 0.0) & (GRP > 0))[0]
     Pw = np.ascontiguousarray(X[X0W, :NF]); Pq = np.ascontiguousarray(X[X0W, NF:])
-    Mfs = np.ascontiguousarray(X[FS, :NF]); Wfs = np.ascontiguousarray(X[FS, NF:]); del X
+    Wfs = np.ascontiguousarray(X[FS, NF:]); assert np.array_equal(FS, np.arange(NF)); Mfs = X[:NF, :NF]; del X
+    import gc; gc.collect()
     log("LU + DtN")
     # ---------------- paddles ----------------
     padloc = np.array([np.where(X0W == e)[0][0] for e in WM])
