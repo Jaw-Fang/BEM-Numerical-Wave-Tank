@@ -1,0 +1,6 @@
+! (1) empty flume with beach: produces eta_m.txt = target signal for active absorption
+&FLUME h=3.0, T=4.0, HW=0.2, DT=0.05, TEND=112.0, LWORK=80.0, ABSL=2.0, ALPHA=1.0, IABS=1, NW=8,
+       DXF=0.28, DXN=0.14, NG=3, XGIN=10.0, 20.0, 40.0 /
+&BODY IBODY=0, B=3.0, D=0.75, XC=30.0 /
+&MOOR IMOOR=0 /
+&ABSORB IABSORB=0, OUTDIR='target_T4' /

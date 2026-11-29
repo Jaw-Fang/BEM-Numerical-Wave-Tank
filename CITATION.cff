@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these programs, please cite the book and this software archive."
+title: "BEM-Numerical-Wave-Tank: companion programs for Boundary Element Simulation of Nonlinear Wave Generation and Moored Floating Structures"
+type: software
+authors:
+  - family-names: Lee
+    given-names: Jaw-Fang
+    affiliation: "National Cheng Kung University"
+license: MIT
+repository-code: "https://github.com/Jaw-Fang/BEM-Numerical-Wave-Tank"
+version: "1.0.0"
+date-released: "2026-12-01"
+preferred-citation:
+  type: book
+  title: "Boundary Element Simulation of Nonlinear Wave Generation and Moored Floating Structures"
+  authors:
+    - family-names: Lee
+      given-names: Jaw-Fang
+  year: 2026

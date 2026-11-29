@@ -1,0 +1,24 @@
+# build products
+*.o
+*.mod
+*.exe
+*.obj
+*.a
+nlwm
+nlwmfb
+wm2nd
+wm2nd_td
+NL3D
+SnakeTD
+SnakeTD2_R1
+alo
+# python
+__pycache__/
+*.pyc
+# run directories and large results
+run*/
+res3/
+npz3/
+resF/
+npzF/
+*.npz

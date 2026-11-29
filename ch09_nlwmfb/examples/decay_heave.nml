@@ -1,0 +1,6 @@
+! (4) moored heave free decay, z0 = 5 cm, smooth release over 1 s
+&FLUME h=3.0, T=4.0, HW=0.2, DT=0.05, TEND=30.0, LWORK=80.0, ABSL=2.0, IABS=1, NW=8, IPADOFF=1,
+       DXF=0.28, DXN=0.14, NG=1, XGIN=10.0 /
+&BODY IBODY=3, B=3.0, D=0.75, XC=30.0, MRATIO=0.6, NWB=16, NBB=40, POSE0=0.0, 0.05, 0.0, TREL=1.0 /
+&MOOR IMOOR=1, KAPPA=1.0 /
+&ABSORB IABSORB=1, IDELAY=1, TARGET='zero_target.txt', OUTDIR='decay_heave' /
