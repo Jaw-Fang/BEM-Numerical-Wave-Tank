@@ -1,5 +1,7 @@
 # BEM-Numerical-Wave-Tank
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24768129.svg)](https://doi.org/10.5281/zenodo.24768129)
+
 Companion programs for the book
 
 > Jaw-Fang Lee (李兆芳), *Boundary Element Simulation of Nonlinear Wave Generation and Moored Floating Structures*, 2026.

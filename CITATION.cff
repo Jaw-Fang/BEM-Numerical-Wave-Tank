@@ -7,6 +7,7 @@ authors:
     given-names: Jaw-Fang
     affiliation: "National Cheng Kung University"
 license: MIT
+doi: "10.5281/zenodo.24768129"
 repository-code: "https://github.com/Jaw-Fang/BEM-Numerical-Wave-Tank"
 version: "1.0.0"
 date-released: "2026-12-01"
